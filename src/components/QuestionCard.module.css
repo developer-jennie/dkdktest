@@ -1,0 +1,84 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: var(--font-body);
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-size: 11px;
+  color: var(--c-fg-faint);
+}
+
+.scene {
+  color: var(--c-accent);
+}
+
+.progress {
+  height: 1px;
+  background: var(--c-line);
+  position: relative;
+  overflow: hidden;
+}
+
+.progressFill {
+  position: absolute;
+  inset: 0;
+  background: var(--c-accent);
+  transform-origin: left center;
+  transition: transform 0.4s ease;
+}
+
+.question {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 4vw, 30px);
+  line-height: 1.4;
+  margin: 0;
+  color: var(--c-cream-white);
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px 20px;
+  background: rgba(20, 8, 15, 0.6);
+  border: 1px solid var(--c-line);
+  color: var(--c-fg);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.15s ease;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.choice:hover {
+  background: rgba(159, 29, 46, 0.18);
+  border-color: var(--c-accent);
+}
+
+.choice:active {
+  transform: translateY(1px);
+}
+
+.choiceKey {
+  color: var(--c-accent);
+  font-family: var(--font-display);
+  font-size: 18px;
+  letter-spacing: 0.04em;
+  min-width: 18px;
+}

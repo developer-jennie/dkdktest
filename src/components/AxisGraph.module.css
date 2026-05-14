@@ -1,0 +1,56 @@
+.graph {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  border: 1px solid var(--c-line);
+  background: rgba(9, 6, 9, 0.6);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 90px 1fr 90px;
+  align-items: center;
+  gap: 14px;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+}
+
+.left {
+  color: var(--c-fg-muted);
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.right {
+  color: var(--c-fg-muted);
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.track {
+  position: relative;
+  height: 2px;
+  background: var(--c-line);
+}
+
+.mid {
+  position: absolute;
+  left: 50%;
+  top: -3px;
+  width: 1px;
+  height: 8px;
+  background: var(--c-fg-faint);
+}
+
+.dot {
+  position: absolute;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--c-accent);
+  box-shadow: 0 0 12px rgba(214, 168, 90, 0.6);
+  transform: translate(-50%, -50%);
+  transition: left 0.5s ease;
+}
